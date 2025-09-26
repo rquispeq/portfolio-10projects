@@ -15,7 +15,7 @@ export function ProjectActions({ demoUrl, githubUrl, variant = "default" }) {
         </Button>
       )}
       {githubUrl && (
-        <Button variant="outline" size="sm" asChild>
+        <Button className="hover:bg-stone-950" variant="outline" size="sm" asChild>
           <a href={githubUrl} target="_blank" rel="noopener noreferrer">
             <Github className="h-4 w-4 mr-2" />
             Código

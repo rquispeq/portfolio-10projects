@@ -1,6 +1,6 @@
 "use client"
 
-import { Globe, Zap, Database, Smartphone, Palette, Code2, Shield, Cpu } from "lucide-react"
+import { Globe, Zap, Database, Smartphone, Palette, Code2, Shield, Cpu, PartyPopper, RectangleEllipsis, BookOpenCheck, CookingPot, ListTodo, Github, NotebookPen, CloudDrizzle, Clapperboard, LineSquiggle  } from "lucide-react"
 import { Header } from "@/components/organisms/Header"
 import { HeroSection } from "@/components/organisms/HeroSection"
 import { Footer } from "@/components/organisms/Footer"
@@ -10,16 +10,16 @@ import { useProjects } from "@/hooks/useProjects"
 const IconFactory = {
   createIcon: (id) => {
     const iconMap = {
-      1: <Globe className="h-6 w-6" />,
-      2: <Zap className="h-6 w-6" />,
-      3: <Database className="h-6 w-6" />,
-      4: <Smartphone className="h-6 w-6" />,
-      5: <Palette className="h-6 w-6" />,
-      6: <Code2 className="h-6 w-6" />,
-      7: <Shield className="h-6 w-6" />,
-      8: <Zap className="h-6 w-6" />,
-      9: <Cpu className="h-6 w-6" />,
-      10: <Database className="h-6 w-6" />,
+      1: <PartyPopper className="h-6 w-6" />,
+      2: <RectangleEllipsis className="h-6 w-6" />,
+      3: <BookOpenCheck className="h-6 w-6" />,
+      4: <CookingPot className="h-6 w-6" />,
+      5: <ListTodo className="h-6 w-6" />,
+      6: <Github className="h-6 w-6" />,
+      7: <NotebookPen className="h-6 w-6" />,
+      8: <LineSquiggle className="h-6 w-6" />,
+      9: <CloudDrizzle className="h-6 w-6" />,
+      10: <Clapperboard className="h-6 w-6" />,
     }
     return iconMap[id] || <Code2 className="h-6 w-6" />
   },
